@@ -1,20 +1,20 @@
 import React from "react";
 
 function NewsCard({ article, index }) {
-  const palettes = [
-    "linear-gradient(135deg, #f43f5e 0%, #f59e0b 100%)",
-    "linear-gradient(135deg, #3b82f6 0%, #ec4899 100%)",
-    "linear-gradient(135deg, #10b981 0%, #06b6d4 100%)",
-    "linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%)"
+  // FIXED: Replaced bright fiery colors with a premium selection of cool oceanic and tech gradients
+  const coolPalettes = [
+    "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)", // Electric Cyan to Royal Blue
+    "linear-gradient(135deg, #0d9488 0%, #059669 100%)", // Deep Teal to Emerald Green
+    "linear-gradient(135deg, #6366f1 0%, #a855f7 100%)", // Indigo to Vivid Purple
+    "linear-gradient(135deg, #00f2fe 0%, #4facfe 100%)"  // Icy Blue to Bright Sky Blue
   ];
   
-  const currentPalette = palettes[index % palettes.length];
+  const currentPalette = coolPalettes[index % coolPalettes.length];
 
   return (
     <div style={{
       display: "flex",
       flexDirection: "row",
-      /* FIXED: Replaced white backing with the exact dark indigo gradient from the Navbar */
       background: "linear-gradient(135deg, #1e1b4b 0%, #311042 100%)",
       borderRadius: "14px",
       boxShadow: "0 10px 25px rgba(0,0,0,0.25)",
@@ -22,7 +22,6 @@ function NewsCard({ article, index }) {
       marginBottom: "25px",
       height: "240px",
       width: "100%",
-      /* FIXED: Adjusted border color to seamlessly blend into the magazine background */
       border: "1px solid #312e81"
     }}>
       
@@ -30,6 +29,7 @@ function NewsCard({ article, index }) {
         width: "180px",
         minWidth: "180px",
         height: "100%",
+        /* FIXED: Applies the fresh, cool color scheme dynamically */
         background: currentPalette,
         display: "flex",
         flexDirection: "column",
@@ -57,11 +57,9 @@ function NewsCard({ article, index }) {
         fontFamily: "sans-serif"
       }}>
         <div style={{ overflow: "hidden" }}>
-          {/* FIXED: Swapped headline to clean white text */}
           <h2 style={{ margin: "0 0 10px 0", fontSize: "1.35rem", color: "#f8fafc", lineHeight: "1.3" }}>
             {article.title}
           </h2>
-          {/* FIXED: Swapped descriptions to high-contrast soft grey text */}
           <p style={{ 
             margin: 0, 
             color: "#cbd5e1", 
@@ -77,7 +75,6 @@ function NewsCard({ article, index }) {
         </div>
         
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "12px" }}>
-          {/* FIXED: Injected an eye-catching vivid cyan for the source label text */}
           <span style={{ fontSize: "0.85rem", fontWeight: "bold", color: "#38bdf8" }}>
             📢 {article.source?.name}
           </span>
