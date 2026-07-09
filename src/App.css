@@ -23,7 +23,7 @@ body {
   max-height: 200px;
 }
 
-/* FIXED: Hides the default broken image icon and uses a clean grey block */
+
 .card img {
   width: 250px;
   min-width: 250px;

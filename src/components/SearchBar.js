@@ -2,14 +2,19 @@ import React from "react";
 
 function SearchBar({ search, setSearch }) {
   return (
-    <div style={{ padding: "10px 0 35px 0", display: "flex", justifyContent: "center" }}>
-      <input 
-        type="text" 
-        placeholder="Search editorial archives..." 
-        value={search} 
+    <div
+      style={{
+        padding: "10px 0 35px 0",
+        display: "flex",
+        justifyContent: "center",
+      }}
+    >
+      <input
+        type="text"
+        placeholder="Search editorial archives..."
+        value={search}
         onChange={(e) => setSearch(e.target.value)}
         style={{
-          /* FIXED: Dropped width to 30% and set background to white */
           width: "30%",
           padding: "12px 16px",
           fontSize: "0.95rem",
@@ -21,7 +26,7 @@ function SearchBar({ search, setSearch }) {
           fontFamily: "Georgia, serif",
           fontStyle: "italic",
           boxShadow: "inset 0 1px 3px rgba(0,0,0,0.05)",
-          boxSizing: "border-box"
+          boxSizing: "border-box",
         }}
       />
     </div>
