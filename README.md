@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+### Kenya News Hub
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based web application that aggregates, filters, and displays real-time news exclusively from **major Kenyan news sites**. This project streamlines local media consumption by pulling data from multiple publishers and presenting it in a clean, unified dashboard tailored specifically for a Kenyan audience. 
 
-## Available Scripts
+### Features
 
-In the project directory, you can run:
+* **Kenya-Only Content:** Curated filtering logic that ensures only news relevant to Kenya is displayed.
+* **Multi-Source Aggregation:** Designed to fetch updates from major local publishers (e.g., The Standard, Daily Nation, Citizen News, Star Kenya).
+* **Real-Time Display:** Fetches the latest headlines dynamically to keep users informed on local breaking news.
+* **Responsive UI:** Built using standard modern web practices to look great on both mobile and desktop screens.
 
-### `npm start`
+### Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The project was bootstrapped using **Create React App** and follows a standard React configuration: 
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* /src: Contains the source code including components, news fetching scripts, and styling.
+* /public: Static assets and the main HTML entry point.
+* package.json: Manages the project dependencies and configuration scripts.
 
-### `npm test`
+### Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Follow these instructions to get a copy of the project up and running on your local machine. 
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Make sure you have **Node.js** and **npm** installed on your system. 
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone the repository: 
 
-### `npm run eject`
+bash
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+git clone https://github.com/gladyssoumaa/news-hub.git
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Use code with caution.
+2. Navigate into the project directory: 
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+bash
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+cd news-hub
 
-## Learn More
+Use code with caution.
+3. Install the required dependencies: 
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+bash
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+npm install
 
-### Code Splitting
+Use code with caution.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Available Scripts
 
-### Analyzing the Bundle Size
+In the project directory, you can run the following commands: 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### npm start
 
-### Making a Progressive Web App
+Runs the app in development mode.
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser. The page will reload automatically if you make edits. 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### npm run build
 
-### Advanced Configuration
+Builds the app for production to the build folder.
+It correctly bundles React in production mode and optimizes the build for peak performance, preparing it for clean deployment. 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### How it Works (Under the Hood)
 
-### Deployment
+While specific architectural details depend on your exact implementation logic in /src, applications of this type typically operate in one of two ways: 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **API Integration:** Pulling from news aggregator APIs or developer portals of specific Kenyan news agencies using custom query parameters (e.g., country=ke).
+2. **RSS Feed / Scraping Parsing:** Pulling public RSS feeds directly from major Kenyan domains and mapping the XML/JSON data directly into React state components.
